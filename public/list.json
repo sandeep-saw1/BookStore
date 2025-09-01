@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "name": "Book",
+    "Title": "Advance React Book",
+    "Price": "$25",
+    "Category": "Paid",
+    "Image": "/images/advance react book.png"
+  },
+  {
+    "id": "2",
+    "name": "Pen",
+    "Title": "Artistic Writer",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/artistic writer.avif"
+  },
+  {
+    "id": "3",
+    "name": "Banner",
+    "Title": "Special Offer Banner",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/banner.jpg"
+  },
+  {
+    "id": "4",
+    "name": "Notebook",
+    "Title": "Classic Letpack",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/classic letpac.jpg"
+  },
+  {
+    "id": "5",
+    "name": "Notebook",
+    "Title": "Daily Productivity",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/daily productivity.jpg"
+  },
+  {
+    "id": "6",
+    "name": "Notebook",
+    "Title": "Designer Notes",
+    "Price": "$18",
+    "Category": "Paid",
+    "Image": "/images/designer notes.avif"
+  },
+  {
+    "id": "7",
+    "name": "Notebook",
+    "Title": "Digital Notes",
+    "Price": "$15",
+    "Category": "Paid",
+    "Image": "/images/digital notes.webp"
+  },
+  {
+    "id": "8",
+    "name": "Book",
+    "Title": "Fantasy Collection",
+    "Price": "$20",
+    "Category": "Paid",
+    "Image": "/images/fantasy collection.avif"
+  },
+  {
+    "id": "9",
+    "name": "Book",
+    "Title": "JavaScript Basics",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/java script.jpg"
+  },
+  {
+    "id": "10",
+    "name": "Book",
+    "Title": "Leather Bound Journal",
+    "Price": "$22",
+    "Category": "Paid",
+    "Image": "/images/leather bound.avif"
+  },
+  {
+    "id": "11",
+    "name": "Book",
+    "Title": "Mastering Python",
+    "Price": "$24",
+    "Category": "Paid",
+    "Image": "/images/mastering python.avif"
+  },
+  {
+    "id": "12",
+    "name": "Case",
+    "Title": "Mobile Case",
+    "Price": "$12",
+    "Category": "Paid",
+    "Image": "/images/mobile case.avif"
+  },
+  {
+    "id": "13",
+    "name": "Pen",
+    "Title": "Premium Pen",
+    "Price": "$10",
+    "Category": "Paid",
+    "Image": "/images/pens.avif"
+  },
+  {
+    "id": "14",
+    "name": "Notebook",
+    "Title": "Premium Notes",
+    "Price": "$17",
+    "Category": "Paid",
+    "Image": "/images/premimum notes.webp"
+  },
+  {
+    "id": "15",
+    "name": "Book",
+    "Title": "Tech World",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/tech world.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Book",
+    "Title": "Advance React Book (2nd Copy)",
+    "Price": "$25",
+    "Category": "Paid",
+    "Image": "/images/advance react book.png"
+  },
+  {
+    "id": "17",
+    "name": "Notebook",
+    "Title": "Classic Letpack (Duplicate)",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/classic letpac.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Book",
+    "Title": "Fantasy Collection Vol.2",
+    "Price": "$20",
+    "Category": "Paid",
+    "Image": "/images/fantasy collection.avif"
+  },
+  {
+    "id": "19",
+    "name": "Book",
+    "Title": "JavaScript Basics (Extended)",
+    "Price": "Free",
+    "Category": "Free",
+    "Image": "/images/java script.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Book",
+    "Title": "Mastering Python Pro",
+    "Price": "$24",
+    "Category": "Paid",
+    "Image": "/images/mastering python.avif"
+  }
+]
